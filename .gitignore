@@ -1,0 +1,27 @@
+# Icarus Verilog compiled output
+*.vvp
+*.out
+a.out
+
+# Simulation waveform dumps (GTKWave)
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.lx2
+*.fsdb
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*~
