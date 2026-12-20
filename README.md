@@ -17,7 +17,7 @@ Full rules and limits will be in [docs/specs.md].
 ## Progress
 
 - [x] 4-bit adder
-- [ ] BCD adder using 4-bit adder
+- [x] BCD adder using 4-bit adder
 - [ ] 10's complement converter and subtractor
 - [ ] Multi-digit adder and subtractor
 - [ ] Multiplier
